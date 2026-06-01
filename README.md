@@ -1,0 +1,2 @@
+# Dual-Linux
+Sistema Operativo
